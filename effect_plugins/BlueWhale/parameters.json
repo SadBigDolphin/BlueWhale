@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "plugin": "Blue Whale",
+  "version": "0.1.0",
+  "kind": "effect",
+  "parameters": [
+    {"id":"gain","name":"Gain","type":"float","min":0,"max":1,"step":0.001,"skew":1,"unit":"%","default":0.3,"description":"Gain of both cascaded stages."},
+    {"id":"tone","name":"Tone","type":"float","min":0,"max":1,"step":0.001,"skew":1,"unit":"%","default":0.42,"description":"Clockwise increases treble."},
+    {"id":"level","name":"Level","type":"float","min":0,"max":1,"step":0.001,"skew":1,"unit":"%","default":0.5,"description":"Output level. Zero mutes the effect."},
+    {"id":"mode","name":"Mode","type":"choice","choices":["CLASSIC","DEEP","SMOOTH"],"default":0,"description":"Voice of the interstage and output networks."},
+    {"id":"bypass","name":"Bypass","type":"bool","default":false,"description":"Pass the latency-aligned dry input."},
+    {"id":"oversampling","name":"Oversampling","type":"choice","choices":["OFF","4x","8x"],"default":1,"description":"Internal nonlinear processing rate."},
+    {"id":"tide","name":"Tide","type":"float","min":-1,"max":1,"step":0.001,"skew":1,"unit":"%","default":0,"description":"Positive emphasizes pick dynamics, negative increases drive on quiet notes."},
+    {"id":"breath","name":"Breath","type":"choice","choices":["OFF","INHALE","EXHALE","WAVE"],"default":0,"description":"Choose the pick-triggered gain contour."},
+    {"id":"breathTime","name":"Breath Time","type":"float","min":20,"max":4000,"step":0,"skew":0.4,"unit":"ms","default":600,"description":"Time to complete a ramp or one wave cycle."},
+    {"id":"breathDepth","name":"Breath Depth","type":"float","min":0,"max":1,"step":0.001,"skew":1,"unit":"%","default":0.5,"description":"Amount of gain modulation."},
+    {"id":"bubble","name":"Bubble","type":"choice","choices":["OFF","LOW","MID","HIGH","LOW+MID","MID+HIGH","EDGES"],"default":0,"description":"Bands sent through the circuit. OFF drives the full signal."},
+    {"id":"bubbleLow","name":"Bubble Low","type":"float","min":40,"max":1000,"step":0,"skew":0.5,"unit":"Hz","default":200,"description":"Lower crossover frequency."},
+    {"id":"bubbleHigh","name":"Bubble High","type":"float","min":1100,"max":14000,"step":0,"skew":0.5,"unit":"Hz","default":3600,"description":"Upper crossover frequency."},
+    {"id":"abyss","name":"Abyss","type":"float","min":0,"max":1,"step":0.001,"skew":1,"unit":"%","default":0,"description":"Amount of filtered short-delay feedback. Zero disables feedback."}
+  ]
+}
