@@ -17,7 +17,7 @@ static AudioProcessorValueTreeState::ParameterLayout layout()
                StringArray{"CLASSIC","DEEP","SMOOTH"},0));
     result.add(std::make_unique<AudioParameterBool>(ParameterID{ids[4],1},names[4],false));
     result.add(std::make_unique<AudioParameterChoice>(ParameterID{ids[5],1},names[5],
-               StringArray{"OFF","4x","8x"},1));
+               StringArray{"OFF","4x","8x"},(int)initial[5]));
     auto continuous = [&](int i, float lo, float hi, float skew, String unit)
     {
         auto attr = AudioParameterFloatAttributes().withLabel(unit)
@@ -97,7 +97,7 @@ void Processor::setStateInformation(const void* data,int size)
         auto restored = ValueTree::fromXml(*xml);
         for (int i = 0; i < (int)std::size(ids); ++i)
             if (!restored.getChildWithProperty("id", ids[i]).isValid())
-                restored.appendChild(ValueTree("PARAM", {{"id",ids[i]}, {"value",initial[i]}}), nullptr);
+                restored.appendChild(ValueTree("PARAM", {{"id",ids[i]}, {"value",i == 5 ? 1.f : initial[i]}}), nullptr);
         state.replaceState(restored);
     }
 }

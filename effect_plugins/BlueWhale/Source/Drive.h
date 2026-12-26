@@ -9,7 +9,7 @@ struct Settings
     float gain=.3f, tone=.42f, level=.5f;
     int mode=0;
     bool bypass=false;
-    int quality=1;
+    int quality=0;
     float tide=0;
     int breath=0;
     float time=600, depth=.5f;

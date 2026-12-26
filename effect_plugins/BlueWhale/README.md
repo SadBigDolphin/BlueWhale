@@ -1,5 +1,7 @@
 # Blue Whale
 
+**v0.1.0-r2** · 新实例的过采样默认 **Off**。需要减少混叠时，可手动选择 4× 或 8×。加载已有工程会恢复原有设置，切换档位不改变插件延迟。
+
 Melancholy Dolphin · Windows x64 · VST3 / Standalone · 0.1.0
 
 Blue Whale 是一款受 BOSS BD-2 启发的吉他过载。建议接在吉他 DI 与音箱、箱体模拟之间。插件本身不含箱体。第一次试音可以把重拨峰值调到约 −12 dBFS，用默认设置交替轻拨和重扫，再试着收小琴上的音量。
@@ -17,7 +19,7 @@ Blue Whale 是一款受 BOSS BD-2 启发的吉他过载。建议接在吉他 DI 
 | TONE | 42% | 顺时针增加高频。 |
 | GAIN | 30% | 同时改变两级放大器的负反馈。零位仍有基础增益。 |
 | Mode | CLASSIC | DEEP 加强低频，SMOOTH 柔化高频颗粒。 |
-| Oversampling | 4x | OFF 以宿主采样率运算，4x 和 8x 减少非线性混叠。 |
+| Oversampling | OFF | OFF 以宿主采样率运算，4x 和 8x 减少非线性混叠。 |
 
 ## DIVE 水下面板
 

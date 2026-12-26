@@ -6,7 +6,7 @@ namespace bluewhale
 {
 inline constexpr const char* ids[] {"gain", "tone", "level", "mode", "bypass", "oversampling", "tide", "breath", "breathTime", "breathDepth", "bubble", "bubbleLow", "bubbleHigh", "abyss"};
 inline constexpr const char* names[] {"Gain", "Tone", "Level", "Mode", "Bypass", "Oversampling", "Tide", "Breath", "Breath Time", "Breath Depth", "Bubble", "Bubble Low", "Bubble High", "Abyss"};
-inline constexpr float initial[] {0.3f, 0.42f, 0.5f, 0, 0, 1, 0, 0, 600, 0.5f, 0, 200, 3600, 0};
+inline constexpr float initial[] {0.3f, 0.42f, 0.5f, 0, 0, 0, 0, 0, 600, 0.5f, 0, 200, 3600, 0};
 
 class Processor final : public juce::AudioProcessor
 {

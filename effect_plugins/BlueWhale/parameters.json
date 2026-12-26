@@ -9,7 +9,7 @@
     {"id":"level","name":"Level","type":"float","min":0,"max":1,"step":0.001,"skew":1,"unit":"%","default":0.5,"description":"Output level. Zero mutes the effect."},
     {"id":"mode","name":"Mode","type":"choice","choices":["CLASSIC","DEEP","SMOOTH"],"default":0,"description":"Voice of the interstage and output networks."},
     {"id":"bypass","name":"Bypass","type":"bool","default":false,"description":"Pass the latency-aligned dry input."},
-    {"id":"oversampling","name":"Oversampling","type":"choice","choices":["OFF","4x","8x"],"default":1,"description":"Internal nonlinear processing rate."},
+    {"id":"oversampling","name":"Oversampling","type":"choice","choices":["OFF","4x","8x"],"default":0,"description":"Internal nonlinear processing rate."},
     {"id":"tide","name":"Tide","type":"float","min":-1,"max":1,"step":0.001,"skew":1,"unit":"%","default":0,"description":"Positive emphasizes pick dynamics, negative increases drive on quiet notes."},
     {"id":"breath","name":"Breath","type":"choice","choices":["OFF","INHALE","EXHALE","WAVE"],"default":0,"description":"Choose the pick-triggered gain contour."},
     {"id":"breathTime","name":"Breath Time","type":"float","min":20,"max":4000,"step":0,"skew":0.4,"unit":"ms","default":600,"description":"Time to complete a ramp or one wave cycle."},

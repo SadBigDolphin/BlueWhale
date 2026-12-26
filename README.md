@@ -1,10 +1,10 @@
 # Blue Whale
 
-Melancholy Dolphin · v0.1.0 · Windows x64 · VST3 / Standalone
+Melancholy Dolphin · v0.1.0-r2 · Windows x64 · VST3 / Standalone
 
 Blue Whale 是一款受 BOSS BD-2 启发的吉他过载单块。轻拨和重扫可以在清音与破音之间切换。打开 DIVE，还能让失真随延音逐渐增强，或只让选定的频段进入过载。
 
-**[下载 Windows x64 发行包](https://github.com/SadBigDolphin/BlueWhale/releases/download/v0.1.0/BlueWhale-0.1.0-Windows-x64.zip)** · [24 秒合成拨弦试听](docs/BlueWhale.wav) · [使用说明](effect_plugins/BlueWhale/README.md) · [参数清单](effect_plugins/BlueWhale/parameters.json)
+**[下载 Windows x64 发行包](https://github.com/SadBigDolphin/BlueWhale/releases/download/v0.1.0-r2/BlueWhale-0.1.0-r2-Windows-x64.zip)** · [24 秒合成拨弦试听](docs/BlueWhale.wav) · [使用说明](effect_plugins/BlueWhale/README.md) · [参数清单](effect_plugins/BlueWhale/parameters.json)
 
 ![Blue Whale 过载单块与 DIVE 扩展面板](docs/Dive.png)
 
@@ -12,7 +12,7 @@ Blue Whale 是一款受 BOSS BD-2 启发的吉他过载单块。轻拨和重扫�
 
 解压后将完整的 `Blue Whale.vst3` 文件夹放入宿主扫描目录，重新扫描插件。也可以直接运行 `Blue Whale.exe`。建议接在吉他 DI 和音箱模拟之间。
 
-从 CLASSIC、GAIN 30%、TONE 42%、LEVEL 50% 开始。点击蓝鲸所在的宽踏板切换旁通。蓝鲸会随拨弦力度喷水，旁通时闭眼。另有低频更丰满的 DEEP 和高频更柔和的 SMOOTH。过采样可选 OFF、4x、8x，默认 4x。
+从 CLASSIC、GAIN 30%、TONE 42%、LEVEL 50% 开始。点击蓝鲸所在的宽踏板切换旁通。蓝鲸会随拨弦力度喷水，旁通时闭眼。另有低频更丰满的 DEEP 和高频更柔和的 SMOOTH。过采样可选 OFF、4x、8x，新实例默认 Off，已有工程保留原设置。
 
 ## DIVE 扩展面板
 
